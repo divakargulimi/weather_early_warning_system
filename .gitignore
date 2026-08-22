@@ -1,0 +1,24 @@
+# Raw and intermediate data
+data/raw/
+data/interim/
+
+# Intermediate processed datasets
+data/processed/rainfall_master.parquet
+data/processed/ml_dataset.parquet
+data/processed/ml_dataset_phase1.parquet
+data/processed/rainfall_monthly.parquet
+data/processed/gis_features.parquet
+
+# Keep these for deployment
+!data/processed/final_ml_dataset.parquet
+!data/processed/location_master.parquet
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
